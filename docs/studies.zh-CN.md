@@ -45,18 +45,17 @@
 
 乐购则是另一个例子。巴菲特在 2013 年卖出 1.14 亿股，先赚了 4,300 万美元。到次年清仓，整笔投资税后亏损 4.44 亿美元。他在 [2014 年股东信](https://www.berkshirehathaway.com/letters/2014ltr.pdf)中批评自己卖得太慢。第一笔盈利已经属于整个交易过程，计算总损益时不能再加一次。
 
-我也复算了此前研究的[两笔石油股退出](https://github.com/runchengxie/buffett-archive/blob/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/docs/research/five.zh-CN.md)。以 2014 年底各投 100 美元、股息再投资为假设，埃克森美孚、康菲石油和 SPY 到 2019 年末分别值 91.56、107.91、172.80 美元。到 2024 年末分别值 179.90、198.06、339.38 美元。两只股票都落后于 SPY。资料只说明卖出后继续持有会怎样，尚未找到将卖出所得与特定新投资逐笔对应的记录。
+我也复算了此前研究的[两笔石油股退出](https://www.sec.gov/Archives/edgar/data/1067983/0000950123-15-002961-index.htm)。以 2014 年底各投 100 美元、股息再投资为假设，埃克森美孚、康菲石油和 SPY 到 2019 年末分别值 91.56、107.91、172.80 美元。到 2024 年末分别值 179.90、198.06、339.38 美元。两只股票都落后于 SPY。资料只说明卖出后继续持有会怎样，尚未找到将卖出所得与特定新投资逐笔对应的记录。
 
 ## 哪些机会当时有条件抓住
 
 巴菲特在 [2004 年大会](https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html)回忆，原打算以约 23 美元买一亿股沃尔玛。假设全部买足，按拆股前口径需要约 23 亿美元。若愿意为每股多付 0.5 美元，整笔最多多花 5,000 万美元。他已经买了一部分，所以余下股份实际需要的加价更少。当时能否以这个价格买齐，材料没有说明。
 
-林奇在[编辑转录稿第 113 行](https://github.com/runchengxie/lynch-archive/blob/e9d776c314a6683ec59115ad3f1fa08f26357f5c/transcripts/stock-shop-geoinvesting.en.md#L113)用沃尔玛说明，上市多年后仍有时间研究成长股。他在[《战胜华尔街》第八章](https://github.com/runchengxie/lynch-archive/blob/e9d776c314a6683ec59115ad3f1fa08f26357f5c/books/beating-the-street/reading/018-ch08.md#L97)比较过可口可乐和美体小铺。他当时更偏爱增长预期更高的后者。他用的可口可乐估值为 30 倍，和伯克希尔前面两次买入的时间不同。拿两人的判断作比较，要先统一报价日期。
 
 ## 巴菲特怎样改变了对科技企业的判断
 
 巴菲特在 [2011 年股东信](https://www.berkshirehathaway.com/letters/2011ltr.pdf)里称赞 IBM 管理层配置资本的能力。他还算过，如果 IBM 用同样的钱回购股票，股价越低，伯克希尔最终持有的比例就越高。
 
-到 [2017 年大会](https://github.com/runchengxie/buffett-archive/blob/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/library/meetings/M-2017-62f3b05bda-1.md#L213-L231)，他承认 IBM 六年间表现低于预期。他谈苹果时更关心消费者习惯。芒格先说两人原本有能力看懂谷歌，巴菲特补充，GEICO 很早就在向谷歌付广告费。客户经验能帮助判断广告有没有用。要复原谷歌当时值多少钱，还得找到当年的报价和盈利预测。
+到 [2017 年大会](https://buffett.cnbc.com/video/2017/05/06/morning-session---2017-berkshire-hathaway-annual-meeting.html)，他承认 IBM 六年间表现低于预期。他谈苹果时更关心消费者习惯。芒格先说两人原本有能力看懂谷歌，巴菲特补充，GEICO 很早就在向谷歌付广告费。客户经验能帮助判断广告有没有用。要复原谷歌当时值多少钱，还得找到当年的报价和盈利预测。
 
 芒格在 [Wesco 2009 年股东信第 3 页](https://www.berkshirehathaway.com/wesco/cm2009.pdf#page=3)谈到另一种限制。Wes-FIC 的浮存金从 2007 年底的 7,600 万美元增至 2009 年底的 2.64 亿美元。他把资金能否免费使用与承保能否保本联系起来。这里的数字只属于 Wes-FIC，不能直接加到伯克希尔合并报表上。

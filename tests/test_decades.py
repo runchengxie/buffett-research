@@ -1,12 +1,12 @@
 from datetime import date
 import unittest
 from scripts import decades as d
-from tests.test_study import CODE
+from tests.test_study import FACTS
 
 
 class Decades(unittest.TestCase):
     def test_pairs(self):
-        paired = list(d.pairs(CODE/'buffett-archive'))
+        paired = list(d.pairs(FACTS))
         self.assertEqual(len(paired),139)
         self.assertEqual(len({(r['year'],r['key']) for r in paired}),139)
         self.assertEqual([r['year'] for r in d.years(paired) if not r['weighted']],[1983])
@@ -21,4 +21,4 @@ class Decades(unittest.TestCase):
         self.assertAlmostEqual(d.after(series,a,c,100,10,.2),129.6-.2*(129.6-18))
 
     def test_wells(self):
-        self.assertEqual([round(r['pe'],2) for r in d.wells(CODE/'buffett-archive')],[11.8,11.49,10.52])
+        self.assertEqual([round(r['pe'],2) for r in d.wells(FACTS)],[11.8,11.49,10.52])

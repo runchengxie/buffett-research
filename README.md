@@ -1,11 +1,22 @@
-# Investment research
+# Buffett Research
 
 [简体中文](README.zh-CN.md)
 
-[Read the case studies](docs/studies.md) · [Coke and McDonald’s in 1998](docs/decades.md) · [Sizing, equal weights and taxes](docs/weights.md) · [Long-term gains and exits](docs/exits.md) · [Apple and the top five holdings](docs/holdings.md) · [Reproduce the results](docs/methods.md) · [Source manifest](docs/sources.json)
+How much did Apple matter to a portfolio copied from Berkshire’s letters? In a delayed simulation for 2018–2023, $100 grew to $205.39 with reported weights and $163.85 with equal weights. Removing Apple reversed the ranking. These are hypothetical pre-tax results.
 
-This private pilot reconstructs large reported positions at Berkshire for 1988–1991. Of six names in both the 1990 and 1991 tables, Coca-Cola contributed 80.1% of the net increase in unrealized gains. The sample excludes dividends and holdings below the disclosure threshold.
+- [What Berkshire paid and how splits change share counts](docs/studies.md)
+- [Changes in the largest holdings](docs/holdings.md)
+- [Reported weights and the Apple comparison](docs/weights.md)
+- [What happened after Berkshire sold](docs/exits.md)
+- [Long holding periods and switching out of Coca-Cola](docs/decades.md)
 
-The Chinese offline exercise asks you to value Precision Castparts using material published by July 9, 2015. It includes dated retrieval and a float scenario. Run the commands in the methods guide to build it.
+## Reproduce the tables
 
-The Buffett and Lynch archives remain independent. This repository contains research and code. Original PDFs and generated tables stay local. The studies describe historical evidence and hypothetical outcomes.
+Run from the repository root with Python 3.11 or later. These steps work offline.
+
+```sh
+python3 -m unittest
+python3 scripts/study.py docs/financial-rows.json "${DATA_ROOT:-$HOME/data}/buffett-research/study"
+```
+
+[Financial rows](docs/financial-rows.json) contain selected figures from [Berkshire’s letters](https://www.berkshirehathaway.com/letters/letters.html). Keys identify the edition and row in the transcription, not a PDF page. Each study lists its assumptions and commands. Price simulations require separate market downloads. See [methods](docs/methods.md) for the source checks and valuation exercise.

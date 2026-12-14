@@ -20,7 +20,7 @@
 
 ## 计算说明
 
-持仓来自[巴菲特资料库固定版本](https://github.com/runchengxie/buffett-archive/tree/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/library/letters)。在工作区中保留这份 Git 历史。若资料库另建了无历史副本，需先核对文件内容，再更新程序中的版本。林奇材料只引用[固定版本](https://github.com/runchengxie/lynch-archive/tree/e9d776c314a6683ec59115ad3f1fa08f26357f5c)，不复制原书。
+程序从[财务数据表](financial-rows.json)读取 1977 至 2021 年的持仓和浮存金数据。数字来自[伯克希尔股东信](https://www.berkshirehathaway.com/letters/letters.html)。表内编号标记整理版本和原行号，缺号对应省略的内容。1989 年和 2007 年各保留两种排版，计算时按指定版本读取。
 
 positions.csv 记录年末持仓。bridge.csv 只列相邻年份都出现的公司，股数按当年拆股校正。公司代码是研究标识。两张表的成本和市值均以千美元计，浮盈变化等于市值变化减成本变化。float.csv 以百万美元计。默认假设收益率为 4%，使用 --rate 可另行设定。不同脚本写入同一目录时会更新同名结果。
 
@@ -31,9 +31,9 @@ positions.csv 记录年末持仓。bridge.csv 只列相邻年份都出现的公�
 使用 Python 3.11 或更新版本和 Git，从仓库根目录执行。下载原件还需要 curl，扫描件识别需要 Poppler 与 Tesseract 英语识别包。已有原件时，省略 --fetch 只校验本机文件。浏览器测试需要 Playwright 与 Chromium。
 
 ```sh
-root="${DATA_ROOT:?}/investment-research"
+root="${DATA_ROOT:-$HOME/data}/buffett-research"
 python3 scripts/sources.py "$root" --fetch --ocr
-python3 scripts/study.py "${CODE_ROOT:?}/buffett-archive" "$root/study"
+python3 scripts/study.py docs/financial-rows.json "$root/study"
 python3 scripts/cases.py
 python3 scripts/lab.py "$root"
 python3 -m unittest

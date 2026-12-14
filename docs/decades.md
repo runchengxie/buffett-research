@@ -66,13 +66,13 @@ Wells Fargo EPS grew faster than purchase prices. Apple’s reference EPS barely
 
 ## Reproduction
 
-[Positions](https://github.com/runchengxie/buffett-archive/tree/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/library/letters) · [Wells Fargo EPS](https://www.sec.gov/Archives/edgar/data/72971/000119312513078820/R177.htm) · [Coke](studies.md) · [Apple and IBM](weights.md)
+[Positions](financial-rows.json) · [Wells Fargo EPS](https://www.sec.gov/Archives/edgar/data/72971/000119312513078820/R177.htm) · [Coke](studies.md) · [Apple and IBM](weights.md)
 
 [Yahoo Finance](https://finance.yahoo.com/quote/KO/history/) split-adjusted closes and dividends were accessed December 14, 2026. Remove an extra $0.18 Coke distribution on September 12, 2001, a date without a close. Keep $0.09 on September 17. The four payments sum to $0.36, equivalent to $0.72 before the 2012 split, consistent with the [issuer’s record](https://investors.coca-colacompany.com/stock-info/year-end).
 
 Reinvest net dividends on ex-dates and increase basis accordingly. Tax positive gains at liquidation. Hold rates fixed, omit intercorporate dividend deductions and use the original per-share basis at every start. Outputs include annual rows and hashes.
 
 ```sh
-python3 -m scripts.decades "$CODE_ROOT/buffett-archive" "$DATA_ROOT/investment-research" --fetch
+python3 -m scripts.decades docs/financial-rows.json "${DATA_ROOT:-$HOME/data}/buffett-research" --fetch
 python3 -m unittest
 ```

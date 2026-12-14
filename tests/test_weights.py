@@ -1,12 +1,12 @@
 from datetime import date
 import unittest
 from scripts import weights as w
-from tests.test_study import CODE
+from tests.test_study import FACTS
 
 
 class Weights(unittest.TestCase):
     def test_basis_and_split(self):
-        rows = list(w.history(CODE/'buffett-archive'))
+        rows = list(w.history(FACTS))
         additions = list(w.accumulation(rows))
         self.assertEqual([r['change_m'] for r in additions[-3:]],[6747,14214,15083])
         self.assertAlmostEqual(additions[-1]['implied_pe'],18.49,places=2)
@@ -17,7 +17,7 @@ class Weights(unittest.TestCase):
             self.assertEqual(len({(r['shares'],r['cost_m']) for r in series}),1)
 
     def test_arrivals(self):
-        tables = {y:[dict(**r,ticker=w.ticker(r['name'])) for r in w.letter(CODE/'buffett-archive',y)]
+        tables = {y:[dict(**r,ticker=w.ticker(r['name'])) for r in w.letter(FACTS,y)]
                   for y in range(2016,2022)}
         rows = list(w.arrivals(tables))
         self.assertEqual(len(rows),13)

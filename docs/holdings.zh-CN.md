@@ -70,10 +70,10 @@
 
 ## 复算
 
-在研究仓库根目录运行下列命令。程序从[固定版本](https://github.com/runchengxie/buffett-archive/tree/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/library/letters)提取六张表，共 90 行。输出保留原文行号。表中金额以百万美元计，试算按每 100 美元计。
+在研究仓库根目录运行下列命令。程序从[财务数据表](financial-rows.json)提取六张表，共 90 行。输出保留原文行号。表中金额以百万美元计，试算按每 100 美元计。
 
 ```sh
-python3 -m scripts.holdings "$CODE_ROOT/buffett-archive" "$DATA_ROOT/investment-research/holdings"
+python3 -m scripts.holdings docs/financial-rows.json "${DATA_ROOT:-$HOME/data}/buffett-research/holdings"
 python3 -m unittest
 ```
 

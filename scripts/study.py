@@ -5,10 +5,9 @@ from decimal import Decimal as D
 from pathlib import Path
 import os
 import re
-import subprocess
+import json
+from functools import lru_cache
 
-BUFFETT = '4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0'
-LYNCH = 'e9d776c314a6683ec59115ad3f1fa08f26357f5c'
 TABLES = {
     1988: ('L-1988-19e0d53f35-1',232,'ABC KO FRE GEICO WPO'),
     1989: ('L-1989-73370bd2ed-1',872,'ABC KO FRE GEICO WPO'),
@@ -20,9 +19,18 @@ LABELS = dict(ABC='Capital Cities', KO='Coca-Cola', FRE='Federal Home Loan',
               GIL='Gillette', GUIN='Guinness')
 
 
+@lru_cache(maxsize=2)
+def financial_rows(path):
+    return json.loads(Path(path).read_text(encoding='utf-8'))
+
+
 def lines(repo, name):
-    return subprocess.check_output(['git','-C',str(repo),'show',
-        f'{BUFFETT}:library/letters/{name}.md'],text=True).splitlines()
+    """Restore table layout at stable row identifiers."""
+    rows = financial_rows(repo)[name]
+    result = [''] * max(map(int, rows))
+    for n, fields in rows.items():
+        result[int(n)-1] = re.sub(r' +[|]', ' |', ' | '.join(fields).strip())
+    return result
 
 
 def positions(repo):

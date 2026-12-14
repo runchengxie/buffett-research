@@ -45,18 +45,17 @@ Berkshire spent $488 million in 2002 and 2003 for about 1.3% of PetroChina. In h
 
 Buffett sold 114 million Tesco shares in 2013 for a $43 million gain. By the 2014 exit the full investment had lost $444 million after tax. He criticized the slow exit in his [2014 letter](https://www.berkshirehathaway.com/letters/2014ltr.pdf). Counting the first gain again would double count part of the trade.
 
-I reproduced the [two oil exits](https://github.com/runchengxie/buffett-archive/blob/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/docs/research/five.md). At year-end 2019 a hypothetical $100 invested at year-end 2014 with dividends reinvested was worth $91.56 in ExxonMobil, $107.91 in ConocoPhillips and $172.80 in SPY. By year-end 2024 the figures were $179.90, $198.06 and $339.38. Both stocks trailed SPY. Evidence tracing the proceeds to specific replacement investments remains missing.
+I reproduced the [two oil exits](https://www.sec.gov/Archives/edgar/data/1067983/0000950123-15-002961-index.htm). At year-end 2019 a hypothetical $100 invested at year-end 2014 with dividends reinvested was worth $91.56 in ExxonMobil, $107.91 in ConocoPhillips and $172.80 in SPY. By year-end 2024 the figures were $179.90, $198.06 and $339.38. Both stocks trailed SPY. Evidence tracing the proceeds to specific replacement investments remains missing.
 
 ## Which opportunities were actionable?
 
 At the [2004 meeting](https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html), Buffett recalled intending to buy 100 million Walmart shares at roughly $23 before splits, a $2.3 billion plan. Paying an extra $0.50 on the whole order would cost at most $50 million. He had already bought some shares. Availability of the remaining quantity at that price is unknown.
 
-Lynch used Walmart to show how long investors might have to study growth in an [edited transcript, line 113](https://github.com/runchengxie/lynch-archive/blob/e9d776c314a6683ec59115ad3f1fa08f26357f5c/transcripts/stock-shop-geoinvesting.en.md#L113). In [Beating the Street, chapter 8](https://github.com/runchengxie/lynch-archive/blob/e9d776c314a6683ec59115ad3f1fa08f26357f5c/books/beating-the-street/reading/018-ch08.md#L97) he preferred the higher expected growth of The Body Shop to Coca-Cola at 30 times earnings. The dates differ from Berkshire’s purchases. A direct comparison needs a common price date.
 
 ## Changing views
 
 In the [2011 letter](https://www.berkshirehathaway.com/letters/2011ltr.pdf) Buffett praised IBM’s capital allocation and illustrated how a lower repurchase price would increase Berkshire’s stake for a given budget.
 
-By the [2017 meeting](https://github.com/runchengxie/buffett-archive/blob/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/library/meetings/M-2017-62f3b05bda-1.md#L213-L231) he acknowledged IBM had disappointed over six years. He discussed Apple through consumer habits. Munger first said they could have understood Google. Buffett added that GEICO had been an early advertiser. Customer experience informs advertising effectiveness. Valuation requires contemporaneous prices and earnings expectations.
+By the [2017 meeting](https://buffett.cnbc.com/video/2017/05/06/morning-session---2017-berkshire-hathaway-annual-meeting.html) he acknowledged IBM had disappointed over six years. He discussed Apple through consumer habits. Munger first said they could have understood Google. Buffett added that GEICO had been an early advertiser. Customer experience informs advertising effectiveness. Valuation requires contemporaneous prices and earnings expectations.
 
 Munger discussed a different constraint in his [2009 Wesco letter, page 3](https://www.berkshirehathaway.com/wesco/cm2009.pdf#page=3). Wes-FIC float rose from $76 million at the end of 2007 to $264 million by year-end 2009. Free use of the money depended on underwriting breaking even. Adding the subsidiary amount to consolidated Berkshire figures would risk double counting.

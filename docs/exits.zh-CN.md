@@ -78,7 +78,7 @@ IBM 在 2016 年末账面亏损 3.31 亿美元。到 [2019 年末](https://www.b
 [PSX / GHC](https://www.berkshirehathaway.com/2015ar/2015ar.pdf) · [XOM / COP](https://www.sec.gov/Archives/edgar/data/1067983/0000950123-15-002961-index.htm) · [WMT / GS](https://www.cbsnews.com/news/berkshire-hathaway-shrinks-goldman-walmart-stakes/) · [PG](https://www.berkshirehathaway.com/2018ar/2018ar.pdf) · [IBM](https://www.dataroma.com/m/hist/hist.php?f=brk&s=IBM) · [WMT](https://www.dataroma.com/m/hist/hist.php?f=brk&s=WMT) · [AAPL 2020](https://www.berkshirehathaway.com/2020ar/2020ar.pdf) · [AAPL 2024](https://blarkad.com/manager/0001067983/cusip/037833100)
 
 ```sh
-python3 -m scripts.exit_prices "$DATA_ROOT/investment-research/exits/prices"
-python3 -m scripts.exits "$CODE_ROOT/buffett-archive" "$DATA_ROOT/investment-research/exits"
+python3 -m scripts.exit_prices "${DATA_ROOT:-$HOME/data}/buffett-research/exits/prices"
+python3 -m scripts.exits docs/financial-rows.json "${DATA_ROOT:-$HOME/data}/buffett-research/exits"
 python3 -m unittest
 ```

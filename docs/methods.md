@@ -20,7 +20,7 @@ The three scans without text layers total 86 pages. Wesco 1996 page 43 was visua
 
 ## Calculation scope
 
-Positions use a [pinned Buffett revision](https://github.com/runchengxie/buffett-archive/tree/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/library/letters). Retain the original Git objects. Before switching to a history-free clone, verify identical files and update the pin. Lynch materials link to a [fixed revision](https://github.com/runchengxie/lynch-archive/tree/e9d776c314a6683ec59115ad3f1fa08f26357f5c) without copying books.
+The [financial rows](financial-rows.json) contain position and float observations from [Berkshire letters](https://www.berkshirehathaway.com/letters/letters.html), 1977–2021. Edition identifiers and sparse row numbers preserve extraction locations. Two layouts each for 1989 and 2007 support different tables.
 
 positions.csv contains year-end observations. bridge.csv matches adjacent years only and adjusts for splits. Codes are research identifiers. Both files use USD thousands for cost and market value. Unrealized change equals market value change less cost change. float.csv uses USD millions. Set --rate to override 4%. Rebuilding in the same directory updates the named outputs.
 
@@ -31,9 +31,9 @@ The oil comparisons start at year-end 2014. Compound dividend-reinvested percent
 Use Python 3.11+ and Git from the repository root. Fetching requires curl. OCR requires Poppler and English Tesseract. Omit --fetch to verify downloaded originals only. Browser tests require Playwright and Chromium.
 
 ```sh
-root="${DATA_ROOT:?}/investment-research"
+root="${DATA_ROOT:-$HOME/data}/buffett-research"
 python3 scripts/sources.py "$root" --fetch --ocr
-python3 scripts/study.py "${CODE_ROOT:?}/buffett-archive" "$root/study"
+python3 scripts/study.py docs/financial-rows.json "$root/study"
 python3 scripts/cases.py
 python3 scripts/lab.py "$root"
 python3 -m unittest

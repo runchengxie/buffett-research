@@ -1,11 +1,22 @@
-# 投资研究
+# 巴菲特研究
 
 [English](README.md)
 
-[阅读研究稿](docs/studies.zh-CN.md) · [1998 年的可口可乐与麦当劳](docs/decades.zh-CN.md) · [建仓、等权与老仓税负](docs/weights.zh-CN.md) · [长期浮盈与卖出后收益](docs/exits.zh-CN.md) · [跟投前五大持仓，苹果贡献了多少](docs/holdings.zh-CN.md) · [复算和练习](docs/methods.zh-CN.md) · [原件清单](docs/sources.json)
+苹果对组合收益影响多大？我按伯克希尔股东信披露的持仓做了模拟，等一年再买。2018 至 2023 年，按披露市值加权，100 美元变成 205.39 美元，等权买入得到 163.85 美元。剔除苹果后，等权组合反超。两组都按税前收益计算。
 
-首批研究复原了伯克希尔从 1988 至 1991 年披露的大额普通股持仓。1990 和 1991 年都在表里的六家公司中，可口可乐占浮盈净增量的 80.1%。计算未含股息，表外仓位也未计入。
+- [买价、拆股与持股数](docs/studies.zh-CN.md)
+- [重仓股的变化](docs/holdings.zh-CN.md)
+- [苹果对组合收益的影响](docs/weights.zh-CN.md)
+- [伯克希尔清仓后，股价怎么走](docs/exits.zh-CN.md)
+- [长期持股与卖出可口可乐的选择](docs/decades.zh-CN.md)
 
-离线练习把时间停在 2015 年 7 月 9 日。你可以先给精密铸件估价，再查看谈判记录。页面还可以按日期检索材料，试算浮存金带来的投资收入。生成方法见复算说明。
+## 复算
 
-巴菲特和林奇的资料库各自独立。本私有仓库保存研究稿和程序，原始 PDF 与生成的表格留在本机。文中区分了历史记录和假设结果。
+在仓库根目录用 Python 3.11 或更新版本执行以下命令。两步都可以离线完成。
+
+```sh
+python3 -m unittest
+python3 scripts/study.py docs/financial-rows.json "${DATA_ROOT:-$HOME/data}/buffett-research/study"
+```
+
+[财务数据表](docs/financial-rows.json)摘录了[伯克希尔股东信](https://www.berkshirehathaway.com/letters/letters.html)里的部分数字。表中编号对应转录版本和行号，和 PDF 页码无关。各篇末尾列出复算命令，模拟收益还需另行下载行情。[方法说明](docs/methods.zh-CN.md)介绍了原件核对和估值练习。

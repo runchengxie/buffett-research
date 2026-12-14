@@ -1,13 +1,13 @@
 import unittest
 
 from scripts import holdings as h
-from tests.test_study import CODE
+from tests.test_study import FACTS
 
 
 class Holdings(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.tables = {y:h.letter(CODE/'buffett-archive',y) for y in range(2016,2022)}
+        cls.tables = {y:h.letter(FACTS,y) for y in range(2016,2022)}
 
     def test_snapshot(self):
         rows = self.tables[2017][:5]

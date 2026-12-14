@@ -70,10 +70,10 @@ The largest reduction occurred in Q2. Q4 ended at the highest multiple with unch
 
 ## Reproduction
 
-Run from the research repository. Six tables yield 90 observations with line numbers in the [pinned editions](https://github.com/runchengxie/buffett-archive/tree/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/library/letters). Source values use USD millions and portfolios start with $100.
+Run from the research repository. Six tables yield 90 observations with line numbers in the [financial rows](financial-rows.json). Source values use USD millions and portfolios start with $100.
 
 ```sh
-python3 -m scripts.holdings "$CODE_ROOT/buffett-archive" "$DATA_ROOT/investment-research/holdings"
+python3 -m scripts.holdings docs/financial-rows.json "${DATA_ROOT:-$HOME/data}/buffett-research/holdings"
 python3 -m unittest
 ```
 

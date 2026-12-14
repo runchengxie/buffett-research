@@ -66,13 +66,13 @@
 
 ## 复算与数据校正
 
-[持仓表原文](https://github.com/runchengxie/buffett-archive/tree/4a242ecff90bd3ab472bd9b73f8ec1e27226f5f0/library/letters) · [富国银行每股盈利](https://www.sec.gov/Archives/edgar/data/72971/000119312513078820/R177.htm) · [可口可乐成本](studies.zh-CN.md) · [苹果与 IBM 成本](weights.zh-CN.md)
+[持仓数据](financial-rows.json) · [富国银行每股盈利](https://www.sec.gov/Archives/edgar/data/72971/000119312513078820/R177.htm) · [可口可乐成本](studies.zh-CN.md) · [苹果与 IBM 成本](weights.zh-CN.md)
 
 行情采用 [Yahoo Finance](https://finance.yahoo.com/quote/KO/history/) 的拆股调整收盘价和逐笔分红，查于 2026 年 12 月 14 日。数据商把 2001 年 9 月 12 日也列为派息日，当天没有收盘价。我删除多出的一条 0.18 美元记录，保留 9 月 17 日的 0.09 美元。四季合计 0.36 美元，按 2012 年拆股前口径为 0.72 美元，与[公司年表](https://investors.coca-colacompany.com/stock-info/year-end)一致。
 
 股息在除息日缴税再投资，新增成本计入税基。期末只对正收益征税。固定税率用于比较，未模拟公司间股息扣除或税制变动。每次起算都沿用原始每股成本。程序保存年度明细与文件校验值。
 
 ```sh
-python3 -m scripts.decades "$CODE_ROOT/buffett-archive" "$DATA_ROOT/investment-research" --fetch
+python3 -m scripts.decades docs/financial-rows.json "${DATA_ROOT:-$HOME/data}/buffett-research" --fetch
 python3 -m unittest
 ```

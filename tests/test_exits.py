@@ -2,12 +2,12 @@ import unittest
 from datetime import date
 from decimal import Decimal
 from scripts import exits
-from tests.test_study import CODE
+from tests.test_study import FACTS
 
 
 class Exits(unittest.TestCase):
     def test_denominators(self):
-        rows = list(exits.snapshots(CODE/'buffett-archive'))
+        rows = list(exits.snapshots(FACTS))
         self.assertEqual(len(rows),20)
         self.assertEqual(rows[0]['denominator_m'],Decimal('9417.611'))
         self.assertEqual(rows[-1]['denominator_m'],246114)

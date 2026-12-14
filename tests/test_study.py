@@ -1,19 +1,15 @@
 from datetime import date
 from decimal import Decimal
 import json
-import os
 from pathlib import Path
 import re
-import subprocess
 import tempfile
 import unittest
 
 from scripts import cases, lab, sources, study
 
 ROOT = Path(__file__).resolve().parents[1]
-CODE = Path(os.environ.get('CODE_ROOT',ROOT.parent))
-if not (CODE/'buffett-archive').is_dir() and ROOT.parent.name=='.worktrees':
-    CODE = ROOT.parents[1]
+FACTS = ROOT/'docs/financial-rows.json'
 
 
 class Checks(unittest.TestCase):
@@ -70,10 +66,9 @@ class Checks(unittest.TestCase):
                     self.assertTrue((p.parent/target).is_file(),target)
 
 
-@unittest.skipUnless((CODE/'buffett-archive').is_dir(),'Requires adjacent private archive')
 class HistoricalInputs(unittest.TestCase):
     def test_reconstruction(self):
-        rows=list(study.positions(CODE/'buffett-archive'))
+        rows=list(study.positions(FACTS))
         self.assertEqual(len(rows),24)
         self.assertEqual(len({(r['company'],r['year']) for r in rows}),24)
         split=list(study.bridge(rows,1990))
@@ -87,18 +82,14 @@ class HistoricalInputs(unittest.TestCase):
         self.assertEqual(round(100*gains['KO']/sum(gains.values()),1),80.1)
 
     def test_float(self):
-        rows=list(study.float_table(CODE/'buffett-archive',Decimal('0.04')))
+        rows=list(study.float_table(FACTS,Decimal('0.04')))
         self.assertEqual(sum(r['underwriting_m'] for r in rows),10534)
         self.assertEqual(sum(r['avg_m'] for r in rows),240449)
         self.assertEqual(sum(r['illustrative_income_m'] for r in rows),Decimal('9617.96'))
 
-    def test_source_pins(self):
-        for name,sha in [('buffett-archive',study.BUFFETT),('lynch-archive',study.LYNCH)]:
-            if not (CODE/name).is_dir():
-                self.skipTest(name)
-            urls=re.findall(name+r'/blob/([0-9a-f]+)/([^#)]+)#L(\d+)',(ROOT/'docs/studies.md').read_text())
-            self.assertTrue(urls)
-            for pin,path,line in urls:
-                self.assertEqual(sha,pin)
-                data=subprocess.check_output(['git','-C',str(CODE/name),'show',pin+':'+path])
-                self.assertTrue(data.splitlines()[int(line)-1].strip())
+    def test_source_rows(self):
+        rows = study.financial_rows(FACTS)
+        self.assertEqual(len(rows),47)
+        self.assertEqual(sum(map(len,rows.values())),533)
+        self.assertEqual({int(k.split('-')[1]) for k in rows},set(range(1977,2022)))
+        self.assertNotIn('https://',FACTS.read_text())

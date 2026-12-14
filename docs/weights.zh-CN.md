@@ -77,6 +77,6 @@
 [Berkshire](https://www.berkshirehathaway.com/letters/letters.html) · [IBM 2010–12](https://www.sec.gov/Archives/edgar/vprr/0504/13000428.pdf#page=140) · [IBM 2013–14](https://www.sec.gov/Archives/edgar/data/51143/000110465915003332/a15-2313_18k.htm) · [IBM 2015](https://www.sec.gov/Archives/edgar/data/51143/000110465916090410/a16-1789_18k.htm) · [Apple 2015–16](https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm) · [Apple 2017](https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm) · [USG 2017](https://www.sec.gov/Archives/edgar/data/757011/000120677418001023/usg_courtesy-pdf.pdf) · [USG 2019](https://www.sec.gov/Archives/edgar/data/757011/000075701119000030/usg_ex991x04242019.htm) · [BNY](https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-announces-planned-change-of-stock-ticker-symbol-to-bny-130465.html) · [Yahoo Finance](https://finance.yahoo.com/quote/SPY/history/)
 
 ```sh
-python3 -m scripts.weights "$CODE_ROOT/buffett-archive" "$DATA_ROOT/investment-research" --fetch
+python3 -m scripts.weights docs/financial-rows.json "${DATA_ROOT:-$HOME/data}/buffett-research" --fetch
 python3 -m unittest
 ```
