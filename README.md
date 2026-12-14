@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-[Read the case studies](docs/studies.md) · [Reproduce the results](docs/methods.md) · [Source manifest](docs/sources.json)
+[Read the case studies](docs/studies.md) · [Apple and the top five holdings](docs/holdings.md) · [Reproduce the results](docs/methods.md) · [Source manifest](docs/sources.json)
 
 This private pilot reconstructs large reported positions at Berkshire for 1988–1991. Of six names in both the 1990 and 1991 tables, Coca-Cola contributed 80.1% of the net increase in unrealized gains. The sample excludes dividends and holdings below the disclosure threshold.
 
