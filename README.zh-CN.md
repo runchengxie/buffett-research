@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-[阅读研究稿](docs/studies.zh-CN.md) · [建仓、等权与老仓税负](docs/weights.zh-CN.md) · [长期浮盈与卖出后收益](docs/exits.zh-CN.md) · [跟投前五大持仓，苹果贡献了多少](docs/holdings.zh-CN.md) · [复算和练习](docs/methods.zh-CN.md) · [原件清单](docs/sources.json)
+[阅读研究稿](docs/studies.zh-CN.md) · [1998 年的可口可乐与麦当劳](docs/decades.zh-CN.md) · [建仓、等权与老仓税负](docs/weights.zh-CN.md) · [长期浮盈与卖出后收益](docs/exits.zh-CN.md) · [跟投前五大持仓，苹果贡献了多少](docs/holdings.zh-CN.md) · [复算和练习](docs/methods.zh-CN.md) · [原件清单](docs/sources.json)
 
 首批研究复原了伯克希尔从 1988 至 1991 年披露的大额普通股持仓。1990 和 1991 年都在表里的六家公司中，可口可乐占浮盈净增量的 80.1%。计算未含股息，表外仓位也未计入。
 
