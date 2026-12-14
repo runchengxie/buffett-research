@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>投资决策练习 · 精密铸件</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:2rem 5%;max-width:1020px;background:#f6f3eb;color:#153832;font:17px/1.8 system-ui}
+header{letter-spacing:.11em;font-size:.86rem;border-bottom:2px solid;padding-bottom:1rem}
+h1,h2{font-family:serif;line-height:1.35}main{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+section{background:white;padding:1.35rem;border:1px solid #dedbd2;border-radius:.6rem}
+input,button,select,textarea{padding:.6em;font:inherit;max-width:100%;border:1px solid #b0bfb9;border-radius:.25em;color:inherit}
+button{background:#14574c;color:white;cursor:pointer}input[type=number]{width:7em}
+textarea{width:100%}article{margin-top:1em;border-top:1px solid #ddd;padding-top:.7em}
+a,small{color:#825017}output{display:block;margin:1em 0;color:#125446;font-weight:650}
+@media(max-width:740px){main{display:block}section{margin-bottom:1em}}
+</style>
+<header>投资研究　／　历史练习　01</header>
+<h1>你愿意为精密铸件付多少钱？</h1>
+<p>把日期停在 2015 年 7 月 9 日。先按已公布的盈利估价，再看后来发生了什么。草稿只留在当前页面。</p>
+<main><section><h2>先估价</h2>
+<p>公司在 5 月 28 日提交年报，稀释每股净利润为 10.66 美元，持续经营业务每股赚 10.77 美元。下面用前者计算。</p>
+<label>你愿付的市盈率　<input id="multiple" type="number" min="0" max="1000" step=".1" placeholder="倍"></label>
+<output id="price">请先填入估值倍数。</output>
+<label>什么情况会让你降低估值？<textarea rows="3" placeholder="记下你最没把握的假设"></textarea></label>
+<button id="answer" disabled>查看谈判记录</button>
+<div id="later" hidden><h3>7 月 9 日，巴菲特报了价</h3>
+<p id="compare"></p><p>7 月 28 日，公司公布季度盈利。过去十二个月每股净利润粗估为 10.22 美元，同一报价相当于 22.99 倍。2020 年股东信中，巴菲特说他高估了未来平均盈利。</p>
+<a href="https://www.sec.gov/Archives/edgar/data/79958/000119312515313151/d54109dprem14a.htm">谈判记录</a> · <a href="https://www.berkshirehathaway.com/letters/2020ltr.pdf">事后回顾</a></div>
+</section><section><h2>当时能查到什么？</h2>
+<label>资料截止日　<input type="date" id="cut" value="2015-07-09"></label>
+<p><label>查找　<input type="search" id="query" value="精密铸件" size="15"></label></p>
+<small>按公开日筛选，再用 TF-IDF 匹配中文词组和英文单词。仅检索本机的编者摘记。链接会打开外部原文。</small>
+<div id="hits" aria-live="polite"></div></section></main>
+<h2>如果没有保险浮存金</h2>
+<p>取伯克希尔 2003 至 2007 年的期初期末浮存金均值。假设每年都能按同一收益率投资，比较有无这笔资金时的税前收入。承保利润单独列示。</p>
+<label>假设年收益率　<input type="range" id="rate" min="-10" max="12" step=".5" value="4"></label>
+<output id="income"></output><p>这项计算没有模拟赔付时点和现金储备。它只衡量假设收益率对结果的影响。</p>
+<script>
+const cards=/*CARDS*/;
+const $=id=>document.getElementById(id);
+function estimate(){
+ const m=$('multiple'),ok=m.value!==''&&m.validity.valid;
+ $('answer').disabled=!ok;$('later').hidden=true;
+ $('price').textContent=ok?'每股 '+(10.66*m.valueAsNumber).toFixed(2)+' 美元':'请先填入估值倍数。';
+}
+$('multiple').oninput=estimate;
+$('answer').onclick=()=>{
+ const delta=10.66*$('multiple').valueAsNumber-235;
+ $('compare').textContent='每股 235 美元，相当于 22.05 倍。你的估值与报价相差 '+Math.abs(delta).toFixed(2)+' 美元。';
+ $('later').hidden=false;
+};
+function tokens(text){
+ return (text.toLowerCase().match(/[a-z0-9]+|[\u4e00-\u9fff]+/g)||[]).flatMap(t=>/^[a-z0-9]/.test(t)?[t]:Array.from({length:t.length-1},(_,i)=>t.slice(i,i+2)));
+}
+function search(){
+ const docs=cards.filter(([d])=>d<=$('cut').value).map(row=>({row,terms:new Set(tokens(row[1]+' '+row[2]))}));
+ const q=new Set(tokens($('query').value)),df=new Map();
+ for(const d of docs)for(const w of d.terms)df.set(w,(df.get(w)||0)+1);
+ const weight=w=>(1+Math.log((1+docs.length)/(1+(df.get(w)||0))))**2;
+ const sum=t=>[...t].reduce((s,w)=>s+weight(w),0);
+ for(const d of docs)d.score=sum([...q].filter(w=>d.terms.has(w)))/Math.sqrt(sum(d.terms)*sum(q)||1);
+ const out=$('hits');out.replaceChildren();
+ for(const {row:[date,topic,note,url]} of docs.filter(d=>d.score>0).sort((a,b)=>b.score-a.score).slice(0,5)){
+  const a=document.createElement('a'),article=document.createElement('article');
+  a.href=url;a.textContent=date+'　查看来源';a.target='_blank';a.rel='noreferrer';
+  article.append(a,document.createElement('br'),note);out.append(article);
+ }
+ if(!out.childElementCount)out.textContent='截止日前的资料中没有匹配项。';
+}
+function income(){const r=Number($('rate').value);$('income').textContent=r+'%　五年假设投资收入 '+(240449*r/10000).toFixed(2)+' 亿美元，同期承保利润 105.34 亿美元。'}
+$('rate').oninput=income;$('cut').oninput=$('query').oninput=search;income();search();estimate();
+</script></html>
