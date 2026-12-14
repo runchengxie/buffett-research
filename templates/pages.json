@@ -1,0 +1,34 @@
+{
+  "en": {
+    "brand": "Buffett Research",
+    "intro": "Berkshire’s portfolio, reconstructed from shareholder letters",
+    "index": "Research index",
+    "about": "Five historical studies with calculations and original sources. Simulated returns depend on the assumptions in each study.",
+    "sections": "In this study",
+    "source": "View source",
+    "cases": {
+      "decades": ["1998–2025", "Switching to McDonald’s left less after tax at five years and more at ten."],
+      "weights": ["2011–2023", "Removing Apple reversed the ranking of equal and reported weights in the delayed simulation."],
+      "holdings": ["2018–2023", "A delayed top-five portfolio finished $28.66 ahead of SPY per $100 invested."],
+      "exits": ["1994–2025", "Six of eight stocks lagged SPY over five years after a full exit. Four were airlines."],
+      "studies": ["1988–1991", "Coca-Cola’s share count doubled in 1990 while the cost stayed flat."],
+      "methods": ["01–05", "Data sources, replication commands and a valuation exercise using Precision Castparts."]
+    }
+  },
+  "zh": {
+    "brand": "巴菲特研究",
+    "intro": "从股东信看伯克希尔怎样买卖股票",
+    "index": "研究目录",
+    "about": "这里收录五篇研究。每篇都列出公开出处和复算方法，模拟收益取决于文中的假设。",
+    "sections": "本篇目录",
+    "source": "查看源文件",
+    "cases": {
+      "decades": ["1998–2025", "假设卖掉可口可乐换成麦当劳，五年后清仓拿到的钱更少，十年后却更多。"],
+      "weights": ["2011–2023", "推迟一年跟投，按披露市值买入赚得更多。剔除苹果后，等权组合反超。"],
+      "holdings": ["2018–2023", "按已披露的前五大持仓跟投，每投入 100 美元，比买入标普 500 基金 SPY 多赚 28.66 美元。"],
+      "exits": ["1994–2025", "伯克希尔清仓后，八只股票里有六只在五年内跑输 SPY。样本里有四家航空公司。"],
+      "studies": ["1988–1991", "1990 年，伯克希尔持有的可口可乐股数翻倍，账面成本没动。"],
+      "methods": ["01–05", "查阅数据出处和复算命令，也可以用精密铸件的年报练习估价。"]
+    }
+  }
+}

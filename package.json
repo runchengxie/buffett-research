@@ -1,0 +1,11 @@
+{
+    "name": "buffett-research",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "node scripts/pages.mjs"
+    },
+    "dependencies": {
+        "marked": "18.4.1"
+    }
+}

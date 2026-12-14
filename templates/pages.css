@@ -1,0 +1,30 @@
+:root{color-scheme:light dark;--paper:#faf8f2;--ink:#272e2a;--accent:#8a4225;--rule:#d8d5cb;--muted:#59625e;--wash:#f0ede4}
+@media(prefers-color-scheme:dark){:root{--paper:#181d1c;--ink:#f1ede4;--accent:#f5ae87;--rule:#404944;--muted:#bbbfb8;--wash:#222a27}}
+body{max-width:62rem;margin:auto;padding:0 5vw;background:var(--paper);color:var(--ink);font:1.05rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}
+header,footer{display:flex;gap:1.5rem;align-items:center;padding:1.3rem 0;font-size:.95rem}
+header{border-bottom:2px solid var(--ink)}
+footer{border-top:1px solid var(--rule);margin:4rem 0 2rem}
+header a:first-child,footer a:first-child{margin-right:auto;font-weight:bold;color:var(--ink)}
+a,summary,small,span{color:var(--accent);text-underline-offset:.22em}
+header a,footer a,.row{text-decoration:none}
+a:hover,summary:hover{text-decoration:underline}
+h1,h2{font-family:Georgia,"Songti SC",serif;line-height:1.35;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,3.3rem);margin:1.5em 0 .45em}
+h2{margin:2em 0 .5em;font-size:1.5rem}
+.intro,.row p{color:var(--muted)}
+.intro{margin-bottom:3rem}
+.row{display:grid;grid-template-columns:10rem 1fr auto;gap:1rem;padding:1.7rem 0;border-top:1px solid var(--rule);color:inherit}
+.row:hover{text-decoration:none;color:var(--accent)}
+.row h2,.row p{margin:0}
+.row p{margin-top:.45rem;font-size:.98rem}
+small{font: .9rem/2 ui-monospace,monospace}
+.study{max-width:48rem;margin:auto}
+.study h1{font-size:clamp(1.8rem,4vw,2.7rem)}
+details{border-block:1px solid var(--rule);padding:.6rem 0;margin:2rem 0}
+summary{cursor:pointer}
+.scroll,pre{overflow:auto;margin:1.6rem 0}
+table{font-variant-numeric:tabular-nums;font-size:.91rem;width:100%;border-collapse:collapse;white-space:nowrap}
+th,pre,tr:nth-child(even){background:var(--wash)}
+td,th{padding:.5rem .7rem;border-bottom:1px solid var(--rule)}
+pre{padding:1rem;font-size:.9rem}
+@media(max-width:680px){.row{grid-template-columns:1fr auto;gap:.35rem}small{grid-column:1/-1}header{gap:.85rem;font-size:.84rem}.row h2{font-size:1.28rem}}
