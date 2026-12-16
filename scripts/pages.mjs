@@ -1,5 +1,5 @@
 import {readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync} from 'node:fs';
-import {dirname, resolve} from 'node:path';
+import {dirname, resolve, sep} from 'node:path';
 import assert from 'node:assert/strict';
 import {marked} from 'marked';
 
@@ -77,7 +77,7 @@ for (const [name, html] of pages) {
     if (href.startsWith('#')) assert(html.includes('id="'+href.slice(1)+'"'));
     else {
       const path = resolve(dirname(out+name), href, href.endsWith('/')?'index.html':'');
-      assert(path.startsWith(resolve(out)+'/') && existsSync(path), name+' '+href);
+      assert(path.startsWith(resolve(out)+sep) && existsSync(path), name+' '+href);
     }
   }
 }

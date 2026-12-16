@@ -2,10 +2,12 @@
 
 [简体中文](README.zh-CN.md) · [Read online](https://runchengxie.github.io/buffett-research/en/)
 
-How much did Apple matter to a portfolio copied from Berkshire’s letters? In a delayed simulation for 2018–2023, $100 grew to $205.39 with reported weights and $163.85 with equal weights. Removing Apple reversed the ranking. These are hypothetical pre-tax results.
+What if you bought the 15 largest stocks listed in Berkshire’s shareholder letters? Would you do better splitting the money equally or following Berkshire’s reported weights?
+
+I waited a year after each fiscal year-end before using that table. Over 2018–2023, $100 grew to $205.39 at reported weights and $163.85 at equal weights. Take Apple out of both portfolios and equal weighting wins. The simulation reinvests dividends and excludes taxes and trading costs.
 
 - [What Berkshire paid and how splits change share counts](docs/studies.md)
-- [Changes in the largest holdings](docs/holdings.md)
+- [Capping Apple in a top-five portfolio](docs/holdings.md)
 - [Reported weights and the Apple comparison](docs/weights.md)
 - [What happened after Berkshire sold](docs/exits.md)
 - [Long holding periods and switching out of Coca-Cola](docs/decades.md)

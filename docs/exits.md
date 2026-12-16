@@ -42,7 +42,9 @@ An equal split of $100 between Apple and the four airlines at the end of 2016 gr
 
 IBM showed a $331 million unrealized loss at year-end 2016. Delta, Southwest and United together still showed a $2.34 billion gain at [year-end 2019](https://www.berkshirehathaway.com/letters/2019ltr.pdf). Buffett confirmed selling all four at the [May 2020 meeting](https://buffett.cnbc.com/video/2020/05/04/berkshire-hathaway-annual-meeting-qa---may-02-2020.html). An equal allocation from the end of [April](https://www.investing.com/news/stock-market-news/berkshire-sells-entire-stakes-in-us-airlines-buffett-2158833) grew to $143.44 in five years. Only United beat SPY. Each airline stayed on the same side of SPY for every April trading-day start.
 
-## Holding another five years
+## What did Berkshire miss in the five years after selling?
+
+Of the eight full exits with five years of data, Walmart and United Airlines beat SPY after the sale. The other six lagged. Four sales came from one decision about airlines, so the eight outcomes are not independent.
 
 Each gap equals terminal stock wealth less SPY wealth per $100. Positive means holding the stock earned more. Blank cells lack a complete window through December 2025.
 
@@ -67,7 +69,7 @@ Each gap equals terminal stock wealth less SPY wealth per $100. Positive means h
 
 Goldman lagged by $67.03 over five years from September 2015 and led by $150.10 over ten. Walmart beat SPY by $25.54 over five years from the September 2018 exit quarter-end. Starting in December instead leaves a $22.46 shortfall.
 
-Stocks lagged SPY in ten of fifteen five-year observations and four of six ten-year observations. For full exits alone, six lagged and two led over five years. Four airlines reflect one sector call. The sample deliberately includes acknowledged mistakes and cannot establish relative skill at buying and selling.
+Stocks lagged SPY in ten of fifteen five-year observations and four of six ten-year observations. The sample deliberately includes acknowledged mistakes and cannot establish relative skill at buying and selling.
 
 ## Sources and reproduction
 

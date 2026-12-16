@@ -1,10 +1,10 @@
-# 复算和练习
+# 怎样复算持仓，怎样给精密铸件估价
 
 [English](methods.md) · [研究稿](studies.zh-CN.md) · [首页](../README.zh-CN.md)
 
 ## 先自己估价
 
-打开本地生成的 lab.zh-CN.html，输入你愿意付的市盈率。练习采用[精密铸件 2015 年 5 月 28 日提交的年报](https://www.sec.gov/Archives/edgar/data/79958/000007995815000035/0000079958-15-000035-index.htm)。输入判断后再看[谈判经过](https://www.sec.gov/Archives/edgar/data/79958/000119312515313151/d54109dprem14a.htm)。巴菲特在 7 月 9 日向卖方报价，伯克希尔到 [8 月 10 日](https://www.berkshirehathaway.com/news/aug1015.pdf)才公布交易。报价日的检索结果看不到这份公告。
+先按下方命令在本地生成练习文件，再打开 `lab.zh-CN.html`，输入你愿意付的市盈率。练习采用[精密铸件 2015 年 5 月 28 日提交的年报](https://www.sec.gov/Archives/edgar/data/79958/000007995815000035/0000079958-15-000035-index.htm)。输入判断后再看[谈判经过](https://www.sec.gov/Archives/edgar/data/79958/000119312515313151/d54109dprem14a.htm)。巴菲特在 7 月 9 日向卖方报价，伯克希尔到 [8 月 10 日](https://www.berkshirehathaway.com/news/aug1015.pdf)才公布交易。报价日的检索结果看不到这份公告。
 
 检索只覆盖[十条中英文关键词摘记](evidence.json)。程序先按日期排除未来资料，再用剩余记录计算 TF-IDF 余弦相似度，最多显示五条。中文按相邻双字切分，英文按单词切分。它会漏掉同义词，单字也不能检索。资料日期采用公告、提交或网页所示日期，精度限于天。摘要是编者后来写的，历史网页可能经过修订。答案与未来材料存放在同一离线文件里，日期限制只作用于检索。程序不调用生成模型，也没有连接其他项目的数据库。
 
