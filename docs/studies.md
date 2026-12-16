@@ -1,10 +1,10 @@
-# Prices and positions at Berkshire
+# How did Berkshire double its Coca-Cola share count in 1990?
 
 [简体中文](studies.zh-CN.md) · [Home](../README.md) · [Methods](methods.md)
 
 Berkshire added 9,177,500 Coca-Cola shares in 1989. The reported share count doubled the following year even though Buffett said Berkshire bought no additional shares.
 
-## An unchanged cost basis
+## From 23.35 million to 46.7 million shares at the same cost
 
 The tables cover common stocks worth more than $100 million each. Freddie Mac stays in scope because Berkshire described the preferred shares as economically equivalent to common stock. Some positions belong to partly owned subsidiaries. The 1988 table explicitly excluded arbitrage commitments.
 

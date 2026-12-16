@@ -1,10 +1,10 @@
-# Reproduction and exercise
+# Reproducing the studies and valuing Precision Castparts
 
 [简体中文](methods.zh-CN.md) · [Studies](studies.md) · [Home](../README.md)
 
 ## Price the company first
 
-Open the locally built lab.zh-CN.html and enter your earnings multiple. The Chinese exercise uses the [May 28, 2015 PCC filing](https://www.sec.gov/Archives/edgar/data/79958/000007995815000035/0000079958-15-000035-index.htm). Then read the [negotiation history](https://www.sec.gov/Archives/edgar/data/79958/000119312515313151/d54109dprem14a.htm). Buffett offered a price privately on July 9. Berkshire announced it on [August 10](https://www.berkshirehathaway.com/news/aug1015.pdf), so that release stays out of July 9 search results.
+Run the commands below, then open the local file `lab.zh-CN.html` and enter your earnings multiple. The Chinese exercise uses the [May 28, 2015 PCC filing](https://www.sec.gov/Archives/edgar/data/79958/000007995815000035/0000079958-15-000035-index.htm). Then read the [negotiation history](https://www.sec.gov/Archives/edgar/data/79958/000119312515313151/d54109dprem14a.htm). Buffett offered a price privately on July 9. Berkshire announced it on [August 10](https://www.berkshirehathaway.com/news/aug1015.pdf), so that release stays out of July 9 search results.
 
 Retrieval covers [ten editorial notes with bilingual keywords](evidence.json). Filtering precedes binary TF-IDF cosine scoring. The top five matches use Chinese bigrams and English words. Synonyms and individual Chinese characters may be missed. Dates refer to announcements, filings or web publication at day resolution. Notes were written later and web pages may have changed. Answer and future material remain in the offline file. The date gate applies only to retrieval. No generative model or separate project database is used.
 

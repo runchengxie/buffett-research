@@ -1,4 +1,4 @@
-# Building a position and deciding when to sell a low-basis stock
+# Following Berkshire with and without Apple
 
 [简体中文](weights.zh-CN.md) · [Home](../README.md) · [Post-sale returns](exits.md)
 
@@ -26,7 +26,7 @@ Thirteen names first appeared in this sample after the initial 2016 list. Median
 
 ## Same names, different weights
 
-Allocate $100 in proportion to disclosed market values or equally across the same stocks. Reinvest dividends in each security and reset each year. Figures are terminal dollars after six years before tax and trading costs.
+Each portfolio starts with $100 and rebalances annually. One follows the relative market values in the letter. The other divides the money equally among the same stocks. Both reinvest dividends in the issuing company. The table shows ending values after six years, before taxes and trading costs.
 
 | Universe | Reported 2017–22 | Equal | Delayed 2018–23 | Equal |
 |---|---:|---:|---:|---:|
@@ -39,7 +39,9 @@ Allocate $100 in proportion to disclosed market values or equally across the sam
 
 The first pair uses snapshots before publication. The delayed pair waits one year. Differences across pairs also reflect different market years.
 
-Delayed reported weights beat equal weights by $41.54 and SPY by $8.45. Without Apple, reported weights trailed equal weights by $10.64. Among the five largest holdings even equal weights beat SPY. Both selection and sizing affected results.
+In the last two columns, the top 15 at reported weights beat equal weighting by $41.54 and SPY by $8.45. Remove Apple and redistribute the money under each rule, and equal weighting leads by $10.64. Differences use unrounded values. Both top-five portfolios beat SPY.
+
+The [top-five study](holdings.md) reports $225.59 for the portfolio and $196.93 for SPY. Each differs by one cent from this table. The cause remains unresolved. Use each study’s own benchmark.
 
 Six tables contain 28 companies across 90 rows. Normalize within the named positions only, excluding other holdings and equity-method investments. Five overseas names use USD-traded proxies with a separate exclusion test. USG converted to cash at $43.50 in 2019 with zero subsequent interest. Include its $0.50 special dividend in 2018. Approximate 2016 and 2018 closes from market value divided by shares and infer the 2017 close of $38.56 from proxy award values and counts.
 

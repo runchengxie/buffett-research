@@ -1,10 +1,10 @@
-# How much did Apple contribute to a portfolio of Berkshire’s five largest listed positions?
+# What happens if you cap Apple at 20% in Berkshire’s top five?
 
 [简体中文](holdings.zh-CN.md) · [Home](../README.md) · [Earlier positions](studies.md)
 
-Starting with $100 at the end of 2017, a portfolio following Berkshire’s published tables each year ended 2023 at $225.59. SPY ended at $196.93. The difference was $28.66.
+Starting with $100 at the end of 2017, a portfolio tracking the five largest holdings by disclosed market value each year ended 2023 at $225.59. SPY ended at $196.93. The difference was $28.66.
 
-Apple’s opening weight rose from 9.34% to 60.76%. Capping direct Apple exposure at 20% at each reset and putting the excess into SPY reduced terminal wealth to $195.35. SPY itself holds Apple.
+Apple’s opening weight rose from 9.34% to 60.76%. Capping direct Apple exposure at 20% at each reset and putting the excess into SPY reduced terminal wealth to $195.35, or $1.58 less than SPY. SPY itself holds Apple.
 
 ## A rule an individual could follow
 

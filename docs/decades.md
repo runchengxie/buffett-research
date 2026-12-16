@@ -1,10 +1,10 @@
-# Berkshire kept Coca-Cola and sold McDonald’s in 1998
+# Would switching from Coca-Cola to McDonald’s in 1998 have paid off after tax?
 
 [简体中文](decades.zh-CN.md) · [Home](../README.md) · [Sizing and tax](weights.md)
 
-Buffett called selling McDonald’s a major mistake in his [1998 letter](https://www.berkshirehathaway.com/letters/1998htm.html). He was discussing that year. Berkshire already held about 30.16 million shares at [year-end 1996](https://www.berkshirehathaway.com/letters/1996.html).
+Buffett called selling McDonald’s a major mistake in his [1998 letter](https://www.berkshirehathaway.com/letters/1998htm.html). Berkshire already held about 30.16 million shares at [year-end 1996](https://www.berkshirehathaway.com/letters/1996.html). I used those holdings to test a hypothetical switch at the end of 1998.
 
-Switching $100 of Coke into McDonald’s at the end of 1998, paying 35% on embedded gains, leaves $45.62 after liquidation five years later versus $56.36 for Coke. Over ten years McDonald’s leads by about $49.71.
+Start with $100 of Coke and pay 35% on the gain when selling. After five years, liquidating the McDonald’s position would leave $45.62, compared with $56.36 for keeping Coke. At ten years the switch came out $49.71 ahead.
 
 ## Reasons to hold
 
