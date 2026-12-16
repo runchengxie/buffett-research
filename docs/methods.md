@@ -22,7 +22,9 @@ The three scans without text layers total 86 pages. Wesco 1996 page 43 was visua
 
 The [financial rows](financial-rows.json) contain position and float observations from [Berkshire letters](https://www.berkshirehathaway.com/letters/letters.html), 1977–2021. Edition identifiers and sparse row numbers preserve extraction locations. Two layouts each for 1989 and 2007 support different tables.
 
-positions.csv contains year-end observations. bridge.csv matches adjacent years only and adjusts for splits. Codes are research identifiers. Both files use USD thousands for cost and market value. Unrealized change equals market value change less cost change. float.csv uses USD millions. Set --rate to override 4%. Rebuilding in the same directory updates the named outputs.
+To check the Coca-Cola cost estimate, find shares and basis for both years in `positions.csv`. Then inspect the split adjustment in `bridge.csv`. This second file matches company identifiers across adjacent years. Both use USD thousands. Subtract the change in cost from the change in market value to get the change in unrealized gain.
+
+Switch to USD millions for `float.csv`. Use `--rate` to change the 4% assumption. Rebuilding in the same directory updates files with matching names.
 
 The oil comparisons start at year-end 2014. Compound dividend-reinvested percentages for [ExxonMobil and SPY](https://totalrealreturns.com/n/XOM,SPY) and [ConocoPhillips](https://totalrealreturns.com/n/COP) before investor taxes or trading costs. Two-decimal annual inputs introduce rounding error.
 

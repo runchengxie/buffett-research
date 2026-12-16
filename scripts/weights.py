@@ -12,7 +12,7 @@ from statistics import mean, median
 
 from scripts import exit_prices as market
 from scripts.exits import close
-from scripts.holdings import letter, EDITIONS
+from scripts.holdings import letter, EDITIONS, growth
 from scripts.study import lines, write
 
 MATCH = {'Phillips':'PSX','U.S. Bancorp':'USB','The Goldman':'GS','Delta':'DAL',
@@ -124,6 +124,24 @@ def portfolios(tables,prices):
                            spy=spy,weighted_pct=100*(wt-1),equal_pct=100*(eq-1),spy_pct=100*(index-1))
 
 
+def rounding_audit(tables, prices):
+    """Reprice the same five holdings with and without annual percentage rounding."""
+    exact = rounded = spy = spy_rounded = 100.0
+    for year, rows in sorted(tables.items()):
+        y = year + 2
+        group = rows[:5]
+        total = sum(r['market_m'] for r in group)
+        factors = {k: factor(prices, k, y) for k in ['SPY', *(r['ticker'] for r in group)]}
+        rounded_factors = {k: 1 + round((v - 1) * 100, 2) / 100 for k, v in factors.items()}
+        differences = [k for k, v in rounded_factors.items() if abs(v - growth(k, y-1, y)) > 1e-10]
+        exact *= sum(r['market_m'] * factors[r['ticker']] for r in group) / total
+        rounded *= sum(r['market_m'] * rounded_factors[r['ticker']] for r in group) / total
+        spy *= factors['SPY']
+        spy_rounded *= rounded_factors['SPY']
+        yield dict(year=y, top5=exact, top5_rounded=rounded, spy=spy,
+                   spy_rounded=spy_rounded, unmatched_symbols=' '.join(differences))
+
+
 def distributions(root,key,fetch):
     p = root/'weights/distributions'/(key+'.json')
     u = market.url(key).replace('1072915200','1356998400')+'&events=div%2Csplits'
@@ -192,6 +210,7 @@ def build(repo,root,fetch):
     newcomers = list(arrivals(tables))
     print('Median cost at first appearance after base year (USD m)',median(r['cost_m'] for r in newcomers))
     for name,records in [('sources',manifest),('universe',names),('positions',rows),('arrivals',newcomers),
+                         ('rounding',rounding_audit(tables,prices)),
                          ('accumulation',accumulation(rows)),('portfolios',portfolios(tables,prices)),
                          ('tax',tax_cases(rows,data))]:
         write(out,name+'.csv',list(records))

@@ -20,7 +20,9 @@ Rank named holdings in the [2016 letter](https://www.berkshirehathaway.com/lette
 | 2023 | 60.76% | 34.41% | 20.54% | 26.18% |
 | Final USD |  | 225.59 | 154.49 | 196.93 |
 
-Apple added about 22 percentage points relative to its SPY replacement in 2020. In 2022 the replacement reduced losses by 4.93 points.
+Apple started 2020 at 34.42% of the portfolio. The portfolio gained 18.97% that year. Putting Apple’s allocation in SPY instead produced a 3.05% loss. In 2022 the same substitution cushioned the loss by 4.93 percentage points.
+
+Annual percentage returns here have two decimal places. Using unrounded inputs moves each ending value by one cent. The [weighting study](weights.md) traces the difference year by year.
 
 The model uses personal capital, fractional shares and dividends reinvested in each stock before fees and taxes. Berkshire B shares grew to $179.93 over the same period. They include interests in operating businesses such as insurance and railroads. The $45.66 gap cannot isolate the effect of [float](studies.md).
 

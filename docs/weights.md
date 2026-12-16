@@ -41,7 +41,11 @@ The first pair uses snapshots before publication. The delayed pair waits one yea
 
 In the last two columns, the top 15 at reported weights beat equal weighting by $41.54 and SPY by $8.45. Remove Apple and redistribute the money under each rule, and equal weighting leads by $10.64. Differences use unrounded values. Both top-five portfolios beat SPY.
 
-The [top-five study](holdings.md) reports $225.59 for the portfolio and $196.93 for SPY. Each differs by one cent from this table. The cause remains unresolved. Use each study’s own benchmark.
+### Why do the top-five results differ by a cent?
+
+The [top-five study](holdings.md) uses annual percentage returns published to two decimal places. Here we take ratios of adjusted closes. For example, the 2023 SPY return of about 26.17578% enters the other study as 26.18%. Both studies use the same six tables with the same one-year delay.
+
+On December 16, 2026 I rounded the annual percentage returns before weighting and compounding. All 30 stock-year inputs and six SPY returns then matched the other study. The portfolio moved from $225.58 to $225.59 and SPY from $196.94 to $196.93. The replication command writes both paths to `weights/rounding.csv`. The final column lists any symbols whose rounded inputs still differ.
 
 Six tables contain 28 companies across 90 rows. Normalize within the named positions only, excluding other holdings and equity-method investments. Five overseas names use USD-traded proxies with a separate exclusion test. USG converted to cash at $43.50 in 2019 with zero subsequent interest. Include its $0.50 special dividend in 2018. Approximate 2016 and 2018 closes from market value divided by shares and infer the 2017 close of $38.56 from proxy award values and counts.
 

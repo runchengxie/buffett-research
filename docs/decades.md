@@ -13,7 +13,9 @@ In the [morning meeting](https://buffett.cnbc.com/video/1998/05/04/morning-sessi
 At the July 14 closing high, the pre-split price of $87.94 represented 53.62 times 1997 diluted EPS of $1.64. The December close of $67 represented 47.18 times full-year EPS of $1.42 in hindsight. Both years included bottling gains per the [1998 annual report](https://investors.coca-colacompany.com/_assets/_a8a9c6ae717e00ed05b8392b5aff7586/cocacolacompany/db/880/10138/annual_report/1998.pdf#page=4). In his [2004 letter](https://www.berkshirehathaway.com/2004ar/2004ar.pdf#page=17), Buffett acknowledged prices had outpaced business results and described the difficulty of trading large stakes.
 
 ## Alternatives and horizons
+Berkshire’s 200 million Coca-Cola shares were worth $13.4 billion at the end of 1998 on a $1.299 billion basis. Each $100 contained about $9.69 of basis and $90.31 of gains. At the assumed 35% rate, selling would cost $31.61 in tax, leaving $68.39 to buy McDonald’s.
 
+The hold portfolio keeps the full $100 invested. Each alternative starts with the after-tax proceeds. All portfolios reinvest net dividends and pay tax on liquidation at the indicated year-end.
 Berkshire’s 200 million shares at year-end 1998 were worth $13.4 billion on a $1.299 billion basis. At 35% each $100 leaves $68.39 to reinvest. Each column assumes liquidation at that year-end and reinvestment of net dividends.
 
 | Year-end 1998 choice | 2003 | 2008 | 2025 |
@@ -47,7 +49,7 @@ Use named positions with identical share counts in consecutive letters from 1977
 | 1990 to 1999 | 10 | 4 | 16.99% | 16.56% | Coke +3.82 |
 | 2000 to 2009 | 10 | 1 | 1.78% | 6.25% | POSCO −2.05 |
 
-GEICO contributed more than the net advantage in the 1980s. Other holdings offset about 5.22 points. Reported weights lagged in nine years out of ten in the 2000s. Equal weights gave more exposure to POSCO in both of its strong observations.
+In the 1980s the reported weights led by 2.97 percentage points a year. GEICO alone added 8.19 points, while the rest offset about 5.22. In the 2000s the reported weights lagged in nine of ten years. Equal weighting put more money in POSCO in both years it qualified, when it rose sharply.
 
 Selection bias is material. Sales, reporting thresholds and splits remove observations. Trades within a year may cancel out. Skip 1983 with one matching stock. Price changes exclude dividends and should be kept separate from the [later total-return study](weights.md).
 

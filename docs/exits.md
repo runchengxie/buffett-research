@@ -4,7 +4,9 @@
 
 Unrealized gains on Apple rose from $346 million at the end of 2016 to $130.066 billion five years later. Apple accounted for 68.31% of the $189.91 billion increase in net unrealized gains across the two equity tables. Adding Amex and Coke brings the share to 79.19%.
 
-Subtract cost from year-end value, then compare snapshots. Berkshire both added to and trimmed Apple. Gains on shares already sold disappear from this measure. Lifetime attribution would also require the history of proceeds and reinvestment. Operating subsidiaries earn money outside these tables.
+Take Apple’s line in the two tables. In 2016, $7.093 billion of market value less $6.747 billion of cost left $346 million. In 2021, $161.155 billion less $31.089 billion left $130.066 billion. Divide the $129.720 billion increase by $189.910 billion for the whole table to get 68.31%.
+
+Berkshire bought and sold Apple shares between these dates. Shares already sold disappear from the year-end table. A full investment result would also include realized gains or losses and dividends.
 
 ## Earlier positions
 
@@ -61,11 +63,13 @@ Each gap equals terminal stock wealth less SPY wealth per $100. Positive means h
 | IBM | 2018-03-31 | exit | 113.85 | −55.56 |  |  |
 | WMT | 2018-09-30 | exit | 185.38 | 25.54 |  |  |
 | DAL | 2020-04-30 | exit | 163.60 | −41.73 |  |  |
-| AAL | 2020-04-30 | exit | 82.85 | −122.47 |  |  |
+| AAL | 2020-04-30 | exit | 82.85 | −122.48 |  |  |
 | UAL | 2020-04-30 | exit | 232.66 | 27.33 |  |  |
 | LUV | 2020-04-30 | exit | 94.67 | −110.65 |  |  |
 | AAPL | 2020-12-31 | trim | 210.47 | 15.08 |  |  |
 | AAPL | 2024-09-30 | trim |  |  |  |  |
+
+The December 16, 2026 rerun gave $82.847624 for American Airlines and $205.322635 for SPY. Subtracting before rounding gives a five-year gap of −$122.48. Subtracting the displayed amounts gives a cent less in magnitude.
 
 Goldman lagged by $67.03 over five years from September 2015 and led by $150.10 over ten. Walmart beat SPY by $25.54 over five years from the September 2018 exit quarter-end. Starting in December instead leaves a $22.46 shortfall.
 
