@@ -42,3 +42,17 @@ class Weights(unittest.TestCase):
         p = list(w.portfolios({2019:rows},data))
         self.assertEqual((p[0]['weighted'],p[0]['equal'],p[0]['spy']),(175,150,120))
         self.assertEqual(p[5]['weighted'],100)
+
+    def test_round_before_weighting(self):
+        # Use one known holding to isolate the annual precision change.
+        prices = {k: {date(2017,12,31): 100, date(2018,12,31): v}
+                  for k, v in [('SPY',95.4302), ('AAPL',94.612)]}
+        table = {2016: [dict(ticker='AAPL', market_m=10)]}
+        row, = w.rounding_audit(table, prices)
+        self.assertAlmostEqual(row['top5'], 94.612)
+        self.assertAlmostEqual(row['top5_rounded'], 94.61)
+        self.assertAlmostEqual(row['spy_rounded'], 95.43)
+        self.assertEqual(row['unmatched_symbols'], '')
+        prices['AAPL'][date(2018,12,31)] = 94.62
+        row, = w.rounding_audit(table, prices)
+        self.assertEqual(row['unmatched_symbols'], 'AAPL')

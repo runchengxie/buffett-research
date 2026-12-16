@@ -20,7 +20,7 @@ The [1990 two-for-one split](https://investors.coca-colacompany.com/stock-info/s
 The six names present in both 1990 and 1991 added $1.967 billion in aggregate unrealized gains. Coca-Cola accounted for $1.576 billion or 80.1%. The rest added roughly $391 million. This compares market value less cost at two dates and excludes dividends. Gillette entered the table through conversion of preferred stock. Its $600 million basis does not establish a new purchase that year.
 
 ## Reconstructing entry prices
-
+Berkshire’s average cost per Coca-Cola share was $41.81 at the end of 1988. In 1989 the cost basis rose by $431.38 million and the share count by 9,177,500. Dividing one change by the other gives about $47 a share. Sales during the year could pull this figure away from the average purchase price.
 Coca-Cola’s 1988 year-end average cost was $41.81. Dividing the subsequent $431.38 million net cost increase by net additions yields about $47.00 per share. Round trips could affect this estimate.
 
 [Coca-Cola’s 1988 annual report, PDF page 37](https://theoraclesclassroom.com/wp-content/uploads/2020/10/Coca-Cola-1988.pdf#page=37) shows EPS of $2.43 for 1987 and $2.85 for 1988. Using prior fiscal-year EPS, the respective prices imply 17.21 and 16.49 times earnings. The higher price corresponds to a slightly lower multiple. These retrospective ratios rely on the later report. Exact trade dates and the public information available at each purchase remain unknown.
